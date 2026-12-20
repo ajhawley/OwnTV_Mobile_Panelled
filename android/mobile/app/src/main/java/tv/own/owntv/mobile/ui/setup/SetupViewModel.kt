@@ -52,6 +52,14 @@ class SetupViewModel(
     val panelServerState = _panelServerState.asStateFlow()
     private var panelServerJob: Job? = null
 
+    private val _accountCheckMessage = MutableStateFlow<String?>(null)
+    val accountCheckMessage = _accountCheckMessage.asStateFlow()
+
+    private val _isCheckingAccount = MutableStateFlow(false)
+    val isCheckingAccount = _isCheckingAccount.asStateFlow()
+
+    private var accountCheckJob: Job? = null
+
     fun refreshPanelServers() {
         if (_panelServerState.value.isLoading) return
 
@@ -144,19 +152,66 @@ class SetupViewModel(
         movies: SyncScopeChoice,
         series: SyncScopeChoice,
         preferHls: Boolean,
-    ) = runImport {
-        importer.xtream(
-            name = name, server = server, username = username, password = password,
-            userAgent = userAgent, httpReferer = httpReferer, autoRefresh = autoRefresh,
-            live = live, movies = movies, series = series, preferHls = preferHls,
-        )
-        if (_panelServerState.value.deviceStatus == PanelDeviceStatus.ACTIVE) {
+        onReady: () -> Unit,
+    ) {
+        accountCheckJob?.cancel()
+        _accountCheckMessage.value = null
+        _isCheckingAccount.value = true
+
+        accountCheckJob = appScope.launch {
             try {
-                syncPanelProviderAssociations(panelServerRepository.loadServers())
+                if (_panelServerState.value.deviceStatus != PanelDeviceStatus.ACTIVE) {
+                    throw IllegalStateException("The device is not approved by the panel.")
+                }
+
+                val matchingServer = panelServerRepository.loadServers()
+                    .firstOrNull { it.baseUrl.trimEnd('/').equals(server.trim().trimEnd('/'), ignoreCase = true) }
+                    ?: throw IllegalStateException("The selected provider is no longer available on the panel.")
+
+                val allowed = panelServerRepository.checkAccount(
+                    providerId = matchingServer.id,
+                    username = username,
+                )
+
+                if (!allowed) {
+                    _accountCheckMessage.value = "The panel did not approve this IPTV account. Please check the username or contact the administrator."
+                    return@launch
+                }
+
+                _isCheckingAccount.value = false
+
+                runImport {
+                    importer.xtream(
+                        name = name, server = server, username = username, password = password,
+                        userAgent = userAgent, httpReferer = httpReferer, autoRefresh = autoRefresh,
+                        live = live, movies = movies, series = series, preferHls = preferHls,
+                    )
+                    if (_panelServerState.value.deviceStatus == PanelDeviceStatus.ACTIVE) {
+                        try {
+                            syncPanelProviderAssociations(panelServerRepository.loadServers())
+                        } catch (cancelled: CancellationException) {
+                            throw cancelled
+                        } catch (_: Exception) {
+                            // A future refresh reconciles the app's local provider list with the panel.
+                        }
+                    }
+                }
+
+                onMain(onReady)
             } catch (cancelled: CancellationException) {
                 throw cancelled
+            } catch (error: PanelApiException) {
+                _accountCheckMessage.value = when (error.errorCode) {
+                    "iptv_account_blocked" -> "This IPTV account has been blocked."
+                    "device_pending" -> "This device is awaiting panel approval."
+                    "device_blocked" -> "This device has been blocked."
+                    "device_revoked" -> "This device has been revoked."
+                    else -> "The panel could not verify this IPTV account. Please try again."
+                }
             } catch (_: Exception) {
-                // A future refresh reconciles the app's local provider list with the panel.
+                _accountCheckMessage.value = "Could not verify this IPTV account with the panel. Check your connection and try again."
+            } finally {
+                _isCheckingAccount.value = false
             }
         }
     }

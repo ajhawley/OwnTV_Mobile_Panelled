@@ -115,6 +115,20 @@ class PanelServerRepository(context: Context) {
         parsed.sortedBy { it.sortOrder }
     }
 
+    /** Check a provider-specific username without ever sending its password. */
+    suspend fun checkAccount(providerId: String, username: String): Boolean = withContext(Dispatchers.IO) {
+        val saved = credentials.getOrCreate()
+        val response = request(
+            method = "POST",
+            path = ACCOUNT_CHECK_PATH,
+            token = saved.token,
+            body = JSONObject()
+                .put("provider_id", providerId)
+                .put("username", username),
+        )
+        response.optBoolean("allowed", false)
+    }
+
     suspend fun updateProviderAssociations(serverIds: List<String>) = withContext(Dispatchers.IO) {
         val saved = credentials.getOrCreate()
         val ids = JSONArray().apply { serverIds.forEach(::put) }
@@ -190,6 +204,7 @@ class PanelServerRepository(context: Context) {
         const val REGISTER_PATH = "/devices/register"
         const val BOOTSTRAP_PATH = "/bootstrap"
         const val PROVIDERS_PATH = "/devices/providers"
+        const val ACCOUNT_CHECK_PATH = "/accounts/check"
         const val TIMEOUT_MS = 12_000
     }
 }

@@ -108,6 +108,8 @@ fun AddSourceForm(
     panelDeviceStatus: PanelDeviceStatus = PanelDeviceStatus.UNKNOWN,
     onRefreshPanelServers: (() -> Unit)? = null,
     onCheckPanelApproval: (() -> Unit)? = null,
+    accountCheckMessage: String? = null,
+    isCheckingAccount: Boolean = false,
 ) {
     val editing = onSave != null
     var serverMenuExpanded by remember { mutableStateOf(false) }
@@ -437,6 +439,19 @@ fun AddSourceForm(
             item(key = "sync-movies") { ScopeRow(MobileIcons.Movie, stringResource(R.string.setup_movies), stringResource(R.string.setup_vod_movie_catalog), syncMovies) { syncMovies = it } }
             item(key = "sync-series") { ScopeRow(MobileIcons.Series, stringResource(R.string.setup_series), stringResource(R.string.setup_tv_series_catalog), syncSeries) { syncSeries = it } }
         }
+        if (accountCheckMessage != null || isCheckingAccount) {
+            item(key = "panel-account-check") {
+                Text(
+                    text = accountCheckMessage ?: "Checking IPTV account with panel…",
+                    modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp),
+                    color = if (isCheckingAccount) {
+                        androidx.compose.material3.MaterialTheme.colorScheme.onSurfaceVariant
+                    } else {
+                        androidx.compose.material3.MaterialTheme.colorScheme.error
+                    },
+                )
+            }
+        }
         item(key = "start") {
             StageButton(
                 onClick = {
@@ -453,10 +468,10 @@ fun AddSourceForm(
                         )
                     }
                 },
-                text = stringResource(if (editing) R.string.common_save else R.string.setup_start_import),
+                text = if (isCheckingAccount) "Checking account…" else stringResource(if (editing) R.string.common_save else R.string.setup_start_import),
                 icon = if (editing) MobileIcons.Check else MobileIcons.Download,
                 style = StageButtonStyle.PRIMARY,
-                enabled = canStart,
+                enabled = canStart && !isCheckingAccount,
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 16.dp),
             )
         }

@@ -105,6 +105,8 @@ fun SetupFlow(
     val state by vm.state.collectAsStateWithLifecycle()
     val progress by vm.progress.collectAsStateWithLifecycle()
     val panelServerState by vm.panelServerState.collectAsStateWithLifecycle()
+    val accountCheckMessage by vm.accountCheckMessage.collectAsStateWithLifecycle()
+    val isCheckingAccount by vm.isCheckingAccount.collectAsStateWithLifecycle()
     // No way to cancel means there is nothing behind this flow, which is exactly what a first run is.
     val firstRun = onCancel == null
     val entryStep = when {
@@ -264,10 +266,13 @@ fun SetupFlow(
                     panelDeviceStatus = panelServerState.deviceStatus,
                     onRefreshPanelServers = vm::refreshPanelServers,
                     onCheckPanelApproval = vm::refreshPanelServers,
+                    accountCheckMessage = accountCheckMessage,
+                    isCheckingAccount = isCheckingAccount,
                     onStartXtream = { name, server, user, pass, ua, referer, refresh, live, movies, series, hls ->
                         importName = name.ifBlank { defaultIptvName }
-                        vm.startXtream(importName!!, server, user, pass, ua, referer, refresh, live, movies, series, hls)
-                        step = Step.IMPORTING
+                        vm.startXtream(importName!!, server, user, pass, ua, referer, refresh, live, movies, series, hls) {
+                            step = Step.IMPORTING
+                        }
                     },
                     onStartM3u = { name, url, ua, referer, refresh ->
                         importName = name.ifBlank { defaultPlaylistName }
