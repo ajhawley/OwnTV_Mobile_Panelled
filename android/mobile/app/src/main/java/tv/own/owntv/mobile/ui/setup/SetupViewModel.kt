@@ -161,12 +161,12 @@ class SetupViewModel(
         accountCheckJob = appScope.launch {
             try {
                 if (_panelServerState.value.deviceStatus != PanelDeviceStatus.ACTIVE) {
-                    throw IllegalStateException("The device is not approved by the panel.")
+                    throw IllegalStateException(context.getString(tv.own.owntv.core.R.string.setup_panel_device_not_approved))
                 }
 
                 val matchingServer = panelServerRepository.loadServers()
                     .firstOrNull { it.baseUrl.trimEnd('/').equals(server.trim().trimEnd('/'), ignoreCase = true) }
-                    ?: throw IllegalStateException("The selected provider is no longer available on the panel.")
+                    ?: throw IllegalStateException(context.getString(tv.own.owntv.core.R.string.setup_panel_provider_unavailable))
 
                 val allowed = panelServerRepository.checkAccount(
                     providerId = matchingServer.id,
@@ -174,7 +174,7 @@ class SetupViewModel(
                 )
 
                 if (!allowed) {
-                    _accountCheckMessage.value = "The panel did not approve this IPTV account. Please check the username or contact the administrator."
+                    _accountCheckMessage.value = context.getString(tv.own.owntv.core.R.string.setup_panel_account_not_approved)
                     return@launch
                 }
 
@@ -202,14 +202,14 @@ class SetupViewModel(
                 throw cancelled
             } catch (error: PanelApiException) {
                 _accountCheckMessage.value = when (error.errorCode) {
-                    "iptv_account_blocked" -> "This IPTV account has been blocked."
-                    "device_pending" -> "This device is awaiting panel approval."
-                    "device_blocked" -> "This device has been blocked."
-                    "device_revoked" -> "This device has been revoked."
-                    else -> "The panel could not verify this IPTV account. Please try again."
+                    "iptv_account_blocked" -> context.getString(tv.own.owntv.core.R.string.setup_panel_account_blocked)
+                    "device_pending" -> context.getString(tv.own.owntv.core.R.string.setup_panel_device_pending_error)
+                    "device_blocked" -> context.getString(tv.own.owntv.core.R.string.setup_panel_device_blocked_error)
+                    "device_revoked" -> context.getString(tv.own.owntv.core.R.string.setup_panel_device_revoked_error)
+                    else -> context.getString(tv.own.owntv.core.R.string.setup_panel_account_check_failed)
                 }
             } catch (_: Exception) {
-                _accountCheckMessage.value = "Could not verify this IPTV account with the panel. Check your connection and try again."
+                _accountCheckMessage.value = context.getString(tv.own.owntv.core.R.string.setup_panel_account_check_connection_failed)
             } finally {
                 _isCheckingAccount.value = false
             }

@@ -547,4 +547,27 @@
     <string name="setup_add_guide">Add a TV guide</string>
     <!-- Translators: Line under Add a TV guide. -->
     <string name="setup_add_guide_line">A fresh install has no guide yet</string>
+
+    <!-- Translators: Status shown while the app checks an IPTV username with the OwnTV panel. -->
+    <string name="setup_panel_account_checking">Checking IPTV account with panel…</string>
+    <!-- Translators: Short label on the button while the IPTV account check is running. -->
+    <string name="setup_panel_account_checking_short">Checking account…</string>
+    <!-- Translators: Error shown when this device is not approved to use the panel. -->
+    <string name="setup_panel_device_not_approved">The device is not approved by the panel.</string>
+    <!-- Translators: Error shown when the selected IPTV provider is no longer assigned to this device. -->
+    <string name="setup_panel_provider_unavailable">The selected provider is no longer available on the panel.</string>
+    <!-- Translators: Error shown when the panel does not approve the IPTV username. -->
+    <string name="setup_panel_account_not_approved">The panel did not approve this IPTV account. Please check the username or contact the administrator.</string>
+    <!-- Translators: Error shown when the panel administrator has blocked this IPTV account. -->
+    <string name="setup_panel_account_blocked">This IPTV account has been blocked.</string>
+    <!-- Translators: Error shown when this device is waiting for panel approval. -->
+    <string name="setup_panel_device_pending_error">This device is awaiting panel approval.</string>
+    <!-- Translators: Error shown when this device has been blocked by the panel administrator. -->
+    <string name="setup_panel_device_blocked_error">This device has been blocked.</string>
+    <!-- Translators: Error shown when this device has been permanently revoked by the panel. -->
+    <string name="setup_panel_device_revoked_error">This device has been revoked.</string>
+    <!-- Translators: General error when the panel cannot verify the IPTV account. -->
+    <string name="setup_panel_account_check_failed">The panel could not verify this IPTV account. Please try again.</string>
+    <!-- Translators: Error shown when the app cannot contact the panel to check the IPTV account. -->
+    <string name="setup_panel_account_check_connection_failed">Could not verify this IPTV account with the panel. Check your connection and try again.</string>
 </resources>

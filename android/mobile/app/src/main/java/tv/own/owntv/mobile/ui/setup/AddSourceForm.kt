@@ -442,7 +442,7 @@ fun AddSourceForm(
         if (accountCheckMessage != null || isCheckingAccount) {
             item(key = "panel-account-check") {
                 Text(
-                    text = accountCheckMessage ?: "Checking IPTV account with panel…",
+                    text = accountCheckMessage ?: stringResource(tv.own.owntv.core.R.string.setup_panel_account_checking),
                     modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp),
                     color = if (isCheckingAccount) {
                         androidx.compose.material3.MaterialTheme.colorScheme.onSurfaceVariant
@@ -468,7 +468,7 @@ fun AddSourceForm(
                         )
                     }
                 },
-                text = if (isCheckingAccount) "Checking account…" else stringResource(if (editing) R.string.common_save else R.string.setup_start_import),
+                text = if (isCheckingAccount) stringResource(tv.own.owntv.core.R.string.setup_panel_account_checking_short) else stringResource(if (editing) R.string.common_save else R.string.setup_start_import),
                 icon = if (editing) MobileIcons.Check else MobileIcons.Download,
                 style = StageButtonStyle.PRIMARY,
                 enabled = canStart && !isCheckingAccount,
