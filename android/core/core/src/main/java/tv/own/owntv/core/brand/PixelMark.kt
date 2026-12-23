@@ -1,5 +1,11 @@
 package tv.own.owntv.core.brand
 
+private fun triangleSide(
+    px: Float, py: Float,
+    qx: Float, qy: Float,
+    rx: Float, ry: Float
+): Float = (px - rx) * (qy - ry) - (qx - rx) * (py - ry)
+
 /**
  * "Pixel": today's TV-set silhouette rebuilt as a dot matrix, on the same
  * 100-unit grid as `owntv_mark_pixel`. Both apps draw it in code so the play triangle can take the
@@ -27,10 +33,9 @@ object PixelMark {
             return (x - cx) * (x - cx) + (y - cy) * (y - cy) <= 18f * 18f
         }
         fun inTriangle(x: Float, y: Float): Boolean {
-            fun s(px: Float, py: Float, qx: Float, qy: Float, rx: Float, ry: Float) = (px - rx) * (qy - ry) - (qx - rx) * (py - ry)
-            val d1 = s(x, y, 38f, 30f, 38f, 70f)
-            val d2 = s(x, y, 38f, 70f, 72f, 50f)
-            val d3 = s(x, y, 72f, 50f, 38f, 30f)
+            val d1 = triangleSide(x, y, 38f, 30f, 38f, 70f)
+            val d2 = triangleSide(x, y, 38f, 70f, 72f, 50f)
+            val d3 = triangleSide(x, y, 72f, 50f, 38f, 30f)
             return !((d1 < 0 || d2 < 0 || d3 < 0) && (d1 > 0 || d2 > 0 || d3 > 0))
         }
         val out = mutableListOf<Dot>()

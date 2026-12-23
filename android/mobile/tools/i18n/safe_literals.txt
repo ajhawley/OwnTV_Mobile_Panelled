@@ -980,19 +980,23 @@
 1	technical	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	%02x
 1	technical	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	AES/GCM/NoPadding
 1	technical	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	AndroidKeyStore
+1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	Approval timestamp must be positive.
 1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	Could not create private app storage.
 1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	Could not save encrypted device credentials.
 1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	No private app storage directory is available.
 1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	Saved OwnTV device credentials could not be unlocked. The app data or Android Keystore may have changed. Contact the administrator before resetting this installation.
 1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	Stored device token is invalid.
 1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	The saved Android Keystore key is missing.
+1	assertion	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	Unsupported credential record version.
 1	regex	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	[a-fA-F0-9]{64}
 2	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	device_id
 2	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	iv
+2	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	last_active_approval_at
 1	file-path	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	owntv-panel-device.json
 1	preference-key	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	owntv.panel.device-token.v1
+2	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	token
 2	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	token_ciphertext
-1	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	version
+2	json	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelDeviceCredentialStore.kt	version
 1	empty	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelServerRepository.kt	\0
 1	url	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelServerRepository.kt	$API_BASE$path
 1	uri	app/src/main/java/tv/own/owntv/mobile/ui/setup/PanelServerRepository.kt	/accounts/check
