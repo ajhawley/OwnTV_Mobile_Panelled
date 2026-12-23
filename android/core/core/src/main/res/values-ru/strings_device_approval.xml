@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Проверка разрешения устройства</string>
+    <string name="device_approval_checking_message">Подождите, пока это устройство будет проверено.</string>
+    <string name="device_approval_pending_title">Устройство ожидает одобрения</string>
+    <string name="device_approval_pending_message">Устройство зарегистрировано и ожидает одобрения администратора.</string>
+    <string name="device_approval_blocked_title">Устройство заблокировано</string>
+    <string name="device_approval_blocked_message">Администратор заблокировал доступ с этого устройства.</string>
+    <string name="device_approval_revoked_title">Доступ к устройству отозван</string>
+    <string name="device_approval_revoked_message">Доступ для этого устройства отозван. Свяжитесь с администратором.</string>
+    <string name="device_approval_conflict_title">Конфликт регистрации устройства</string>
+    <string name="device_approval_conflict_message">Не удалось сопоставить эту установку с регистрацией в панели. Свяжитесь с администратором.</string>
+    <string name="device_approval_expired_title">Требуется проверка разрешения</string>
+    <string name="device_approval_expired_message">Устройство находилось офлайн более семи дней. Подключитесь к интернету и повторите попытку.</string>
+    <string name="device_approval_unverified_title">Не удалось проверить устройство</string>
+    <string name="device_approval_unverified_message">Подключитесь к интернету и повторите попытку. У этого устройства нет действующего офлайн-разрешения.</string>
+    <string name="device_approval_retry">Повторить</string>
+    <string name="device_approval_exit">Выйти</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Kontrollerer enhetsgodkjenning</string>
+    <string name="device_approval_checking_message">Vent mens denne enheten blir bekreftet.</string>
+    <string name="device_approval_pending_title">Enheten venter på godkjenning</string>
+    <string name="device_approval_pending_message">Denne enheten er registrert og venter på godkjenning fra en administrator.</string>
+    <string name="device_approval_blocked_title">Enheten er blokkert</string>
+    <string name="device_approval_blocked_message">En administrator har blokkert tilgang fra denne enheten.</string>
+    <string name="device_approval_revoked_title">Enhetstilgang tilbakekalt</string>
+    <string name="device_approval_revoked_message">Tilgangen for denne enheten er tilbakekalt. Kontakt administratoren.</string>
+    <string name="device_approval_conflict_title">Konflikt ved enhetsregistrering</string>
+    <string name="device_approval_conflict_message">Denne installasjonen kunne ikke kobles til registreringen i panelet. Kontakt administratoren.</string>
+    <string name="device_approval_expired_title">Godkjenningskontroll kreves</string>
+    <string name="device_approval_expired_message">Denne enheten har vært frakoblet i mer enn sju dager. Koble til internett og prøv igjen.</string>
+    <string name="device_approval_unverified_title">Kan ikke bekrefte enheten</string>
+    <string name="device_approval_unverified_message">Koble til internett og prøv igjen. Denne enheten har ingen gyldig frakoblet godkjenning.</string>
+    <string name="device_approval_retry">Prøv igjen</string>
+    <string name="device_approval_exit">Avslutt</string>
+</resources>

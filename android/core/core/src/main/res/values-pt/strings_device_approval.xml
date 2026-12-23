@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">A verificar a aprovação do dispositivo</string>
+    <string name="device_approval_checking_message">Aguarde enquanto este dispositivo é verificado.</string>
+    <string name="device_approval_pending_title">Dispositivo a aguardar aprovação</string>
+    <string name="device_approval_pending_message">Este dispositivo está registado e aguarda a aprovação de um administrador.</string>
+    <string name="device_approval_blocked_title">Dispositivo bloqueado</string>
+    <string name="device_approval_blocked_message">Um administrador bloqueou o acesso a partir deste dispositivo.</string>
+    <string name="device_approval_revoked_title">Acesso ao dispositivo revogado</string>
+    <string name="device_approval_revoked_message">O acesso deste dispositivo foi revogado. Contacte o administrador.</string>
+    <string name="device_approval_conflict_title">Conflito no registo do dispositivo</string>
+    <string name="device_approval_conflict_message">Não foi possível associar esta instalação ao respetivo registo no painel. Contacte o administrador.</string>
+    <string name="device_approval_expired_title">É necessária uma verificação da aprovação</string>
+    <string name="device_approval_expired_message">Este dispositivo esteve offline durante mais de sete dias. Ligue-se à Internet e tente novamente.</string>
+    <string name="device_approval_unverified_title">Não foi possível verificar este dispositivo</string>
+    <string name="device_approval_unverified_message">Ligue-se à Internet e tente novamente. Este dispositivo não tem uma aprovação offline válida.</string>
+    <string name="device_approval_retry">Tentar novamente</string>
+    <string name="device_approval_exit">Sair</string>
+</resources>

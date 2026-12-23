@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Ověřování schválení zařízení</string>
+    <string name="device_approval_checking_message">Počkejte prosím, než bude toto zařízení ověřeno.</string>
+    <string name="device_approval_pending_title">Zařízení čeká na schválení</string>
+    <string name="device_approval_pending_message">Toto zařízení je zaregistrováno a čeká na schválení správcem.</string>
+    <string name="device_approval_blocked_title">Zařízení je zablokováno</string>
+    <string name="device_approval_blocked_message">Správce zablokoval přístup z tohoto zařízení.</string>
+    <string name="device_approval_revoked_title">Přístup zařízení byl odebrán</string>
+    <string name="device_approval_revoked_message">Přístup tohoto zařízení byl odebrán. Kontaktujte správce.</string>
+    <string name="device_approval_conflict_title">Konflikt registrace zařízení</string>
+    <string name="device_approval_conflict_message">Tuto instalaci se nepodařilo spárovat s registrací v panelu. Kontaktujte správce.</string>
+    <string name="device_approval_expired_title">Je vyžadováno ověření schválení</string>
+    <string name="device_approval_expired_message">Toto zařízení bylo offline déle než sedm dní. Připojte se k internetu a zkuste to znovu.</string>
+    <string name="device_approval_unverified_title">Zařízení nelze ověřit</string>
+    <string name="device_approval_unverified_message">Připojte se k internetu a zkuste to znovu. Toto zařízení nemá platné offline schválení.</string>
+    <string name="device_approval_retry">Zkusit znovu</string>
+    <string name="device_approval_exit">Ukončit</string>
+</resources>

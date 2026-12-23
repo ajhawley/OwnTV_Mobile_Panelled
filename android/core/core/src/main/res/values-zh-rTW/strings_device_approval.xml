@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">正在檢查裝置核准狀態</string>
+    <string name="device_approval_checking_message">請稍候，正在驗證此裝置。</string>
+    <string name="device_approval_pending_title">裝置等待核准</string>
+    <string name="device_approval_pending_message">此裝置已註冊，正在等待管理員核准。</string>
+    <string name="device_approval_blocked_title">裝置已遭封鎖</string>
+    <string name="device_approval_blocked_message">管理員已封鎖此裝置的存取權限。</string>
+    <string name="device_approval_revoked_title">裝置存取權限已撤銷</string>
+    <string name="device_approval_revoked_message">此裝置的存取權限已被撤銷。請聯絡管理員。</string>
+    <string name="device_approval_conflict_title">裝置註冊衝突</string>
+    <string name="device_approval_conflict_message">無法將此安裝與控制面板中的註冊紀錄配對。請聯絡管理員。</string>
+    <string name="device_approval_expired_title">需要重新檢查核准狀態</string>
+    <string name="device_approval_expired_message">此裝置已離線超過七天。請連線至網際網路後重試。</string>
+    <string name="device_approval_unverified_title">無法驗證此裝置</string>
+    <string name="device_approval_unverified_message">請連線至網際網路後重試。此裝置沒有有效的離線核准。</string>
+    <string name="device_approval_retry">重試</string>
+    <string name="device_approval_exit">結束</string>
+</resources>

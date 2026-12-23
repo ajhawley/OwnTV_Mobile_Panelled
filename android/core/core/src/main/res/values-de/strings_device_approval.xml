@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Gerätefreigabe wird überprüft</string>
+    <string name="device_approval_checking_message">Bitte warten Sie, während dieses Gerät überprüft wird.</string>
+    <string name="device_approval_pending_title">Gerät wartet auf Freigabe</string>
+    <string name="device_approval_pending_message">Dieses Gerät ist registriert und wartet auf die Freigabe durch einen Administrator.</string>
+    <string name="device_approval_blocked_title">Gerät gesperrt</string>
+    <string name="device_approval_blocked_message">Ein Administrator hat den Zugriff von diesem Gerät gesperrt.</string>
+    <string name="device_approval_revoked_title">Gerätezugriff widerrufen</string>
+    <string name="device_approval_revoked_message">Der Zugriff für dieses Gerät wurde widerrufen. Wenden Sie sich an den Administrator.</string>
+    <string name="device_approval_conflict_title">Konflikt bei der Geräteregistrierung</string>
+    <string name="device_approval_conflict_message">Diese Installation konnte keiner Registrierung im Panel zugeordnet werden. Wenden Sie sich an den Administrator.</string>
+    <string name="device_approval_expired_title">Freigabeprüfung erforderlich</string>
+    <string name="device_approval_expired_message">Dieses Gerät war länger als sieben Tage offline. Stellen Sie eine Internetverbindung her und versuchen Sie es erneut.</string>
+    <string name="device_approval_unverified_title">Gerät kann nicht überprüft werden</string>
+    <string name="device_approval_unverified_message">Stellen Sie eine Internetverbindung her und versuchen Sie es erneut. Für dieses Gerät liegt keine gültige Offline-Freigabe vor.</string>
+    <string name="device_approval_retry">Erneut versuchen</string>
+    <string name="device_approval_exit">Beenden</string>
+</resources>

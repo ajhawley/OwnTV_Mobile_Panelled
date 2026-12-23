@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Apparaatgoedkeuring controleren</string>
+    <string name="device_approval_checking_message">Even geduld terwijl dit apparaat wordt geverifieerd.</string>
+    <string name="device_approval_pending_title">Apparaat wacht op goedkeuring</string>
+    <string name="device_approval_pending_message">Dit apparaat is geregistreerd en wacht op goedkeuring door een beheerder.</string>
+    <string name="device_approval_blocked_title">Apparaat geblokkeerd</string>
+    <string name="device_approval_blocked_message">Een beheerder heeft de toegang vanaf dit apparaat geblokkeerd.</string>
+    <string name="device_approval_revoked_title">Toegang tot apparaat ingetrokken</string>
+    <string name="device_approval_revoked_message">De toegang voor dit apparaat is ingetrokken. Neem contact op met de beheerder.</string>
+    <string name="device_approval_conflict_title">Conflict bij apparaatregistratie</string>
+    <string name="device_approval_conflict_message">Deze installatie kon niet worden gekoppeld aan de registratie in het paneel. Neem contact op met de beheerder.</string>
+    <string name="device_approval_expired_title">Goedkeuringscontrole vereist</string>
+    <string name="device_approval_expired_message">Dit apparaat is langer dan zeven dagen offline geweest. Maak verbinding met internet en probeer het opnieuw.</string>
+    <string name="device_approval_unverified_title">Kan dit apparaat niet verifiëren</string>
+    <string name="device_approval_unverified_message">Maak verbinding met internet en probeer het opnieuw. Dit apparaat heeft geen geldige offlinegoedkeuring.</string>
+    <string name="device_approval_retry">Opnieuw proberen</string>
+    <string name="device_approval_exit">Afsluiten</string>
+</resources>

@@ -16,6 +16,8 @@ import android.os.Bundle
 import android.util.Rational
 import android.view.WindowManager
 import androidx.activity.compose.setContent
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
@@ -38,6 +40,8 @@ import tv.own.owntv.mobile.cast.CastController
 import tv.own.owntv.mobile.playback.PipController
 import tv.own.owntv.mobile.ui.screens.live.LiveTuner
 import tv.own.owntv.mobile.ui.components.MobileSheetHost
+import tv.own.owntv.mobile.ui.setup.DeviceApprovalController
+import tv.own.owntv.mobile.ui.setup.DeviceApprovalScreen
 import tv.own.owntv.mobile.ui.shell.MobileShell
 import tv.own.owntv.mobile.ui.theme.GlassBackdropRoot
 import tv.own.owntv.mobile.ui.theme.MobileTheme
@@ -58,6 +62,7 @@ open class MainActivity : FragmentActivity() {
     private val cast: CastController by inject()
     private val localeStore: LocaleStore by inject()
     private val settings: SettingsRepository by inject()
+    private val deviceApproval: DeviceApprovalController by inject()
     private val autoRefresh: tv.own.owntv.core.sync.AutoRefresh by inject()
     private val vodTuner: tv.own.owntv.mobile.ui.screens.library.VodTuner by inject()
     private val relock: tv.own.owntv.core.categorylock.CategoryRelock by inject()
@@ -154,10 +159,12 @@ open class MainActivity : FragmentActivity() {
         // active (straight away, or as soon as first-run setup has made one).
         lifecycleScope.launch {
             settings.activeProfileId.first { it >= 0 }
+            deviceApproval.state.first { it.canUseApp }
             autoRefresh.check(includeStartup = true)
         }
         setContent {
             tv.own.owntv.mobile.ui.LocalizedContent(localeStore) {
+            val approvalState by deviceApproval.state.collectAsState()
             MobileTheme {
                 // The wallpaper and its blurred copy sit outside the shell, so the frost every glass
                 // panel samples is one image for the whole app rather than one per panel.
@@ -168,9 +175,21 @@ open class MainActivity : FragmentActivity() {
                         // Width, not device type: a phone in landscape and a tablet in split-screen
                         // are the same problem, and the configuration re-reads itself on every
                         // rotation and resize.
-                        MobileShell(windowWidthDp = LocalConfiguration.current.screenWidthDp)
-                        // The Settings PIN before a long-press change, when the Settings lock asks for it.
-                        tv.own.owntv.mobile.ui.categorylock.MenuChangeGateHost()
+                        if (approvalState.canUseApp) {
+                            MobileShell(windowWidthDp = LocalConfiguration.current.screenWidthDp)
+                            // The Settings PIN before a long-press change, when the Settings lock asks for it.
+                            tv.own.owntv.mobile.ui.categorylock.MenuChangeGateHost()
+                        } else {
+                            DeviceApprovalScreen(
+                                state = approvalState,
+                                onRetry = {
+                                    lifecycleScope.launch {
+                                        deviceApproval.refresh(force = true)
+                                    }
+                                },
+                                onExit = { finishAffinity() },
+                            )
+                        }
                     }
                 }
             }
@@ -332,6 +351,7 @@ open class MainActivity : FragmentActivity() {
     override fun onResume() {
         super.onResume()
         wasInPipWindow = false
+        lifecycleScope.launch { deviceApproval.refresh() }
     }
 
     override fun onStart() {

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">デバイスの承認を確認しています</string>
+    <string name="device_approval_checking_message">このデバイスの確認が完了するまでお待ちください。</string>
+    <string name="device_approval_pending_title">デバイスは承認待ちです</string>
+    <string name="device_approval_pending_message">このデバイスは登録済みで、管理者の承認を待っています。</string>
+    <string name="device_approval_blocked_title">デバイスはブロックされています</string>
+    <string name="device_approval_blocked_message">管理者によってこのデバイスからのアクセスがブロックされています。</string>
+    <string name="device_approval_revoked_title">デバイスのアクセス権が取り消されました</string>
+    <string name="device_approval_revoked_message">このデバイスのアクセス権は取り消されました。管理者にお問い合わせください。</string>
+    <string name="device_approval_conflict_title">デバイス登録の競合</string>
+    <string name="device_approval_conflict_message">このインストールをパネル上の登録情報と照合できませんでした。管理者にお問い合わせください。</string>
+    <string name="device_approval_expired_title">承認の確認が必要です</string>
+    <string name="device_approval_expired_message">このデバイスは7日を超えてオフラインでした。インターネットに接続して再試行してください。</string>
+    <string name="device_approval_unverified_title">デバイスを確認できません</string>
+    <string name="device_approval_unverified_message">インターネットに接続して再試行してください。このデバイスには有効なオフライン承認がありません。</string>
+    <string name="device_approval_retry">再試行</string>
+    <string name="device_approval_exit">終了</string>
+</resources>

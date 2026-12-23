@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">डिवाइस की मंज़ूरी जाँची जा रही है</string>
+    <string name="device_approval_checking_message">इस डिवाइस के सत्यापन तक कृपया प्रतीक्षा करें।</string>
+    <string name="device_approval_pending_title">डिवाइस मंज़ूरी की प्रतीक्षा में है</string>
+    <string name="device_approval_pending_message">यह डिवाइस पंजीकृत है और व्यवस्थापक की मंज़ूरी की प्रतीक्षा कर रहा है।</string>
+    <string name="device_approval_blocked_title">डिवाइस ब्लॉक किया गया</string>
+    <string name="device_approval_blocked_message">व्यवस्थापक ने इस डिवाइस से पहुँच ब्लॉक कर दी है।</string>
+    <string name="device_approval_revoked_title">डिवाइस की पहुँच रद्द की गई</string>
+    <string name="device_approval_revoked_message">इस डिवाइस की पहुँच रद्द कर दी गई है। व्यवस्थापक से संपर्क करें।</string>
+    <string name="device_approval_conflict_title">डिवाइस पंजीकरण में विरोध</string>
+    <string name="device_approval_conflict_message">इस इंस्टॉलेशन का पैनल पंजीकरण से मिलान नहीं हो सका। व्यवस्थापक से संपर्क करें।</string>
+    <string name="device_approval_expired_title">मंज़ूरी की जाँच आवश्यक है</string>
+    <string name="device_approval_expired_message">यह डिवाइस सात दिनों से अधिक समय तक ऑफ़लाइन रहा है। इंटरनेट से जुड़ें और फिर कोशिश करें।</string>
+    <string name="device_approval_unverified_title">इस डिवाइस का सत्यापन नहीं हो सका</string>
+    <string name="device_approval_unverified_message">इंटरनेट से जुड़ें और फिर कोशिश करें। इस डिवाइस के पास मान्य ऑफ़लाइन मंज़ूरी नहीं है।</string>
+    <string name="device_approval_retry">फिर कोशिश करें</string>
+    <string name="device_approval_exit">बाहर निकलें</string>
+</resources>

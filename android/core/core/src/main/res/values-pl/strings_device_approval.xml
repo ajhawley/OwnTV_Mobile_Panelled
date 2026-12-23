@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Sprawdzanie zatwierdzenia urządzenia</string>
+    <string name="device_approval_checking_message">Poczekaj, trwa weryfikacja tego urządzenia.</string>
+    <string name="device_approval_pending_title">Urządzenie oczekuje na zatwierdzenie</string>
+    <string name="device_approval_pending_message">To urządzenie jest zarejestrowane i oczekuje na zatwierdzenie przez administratora.</string>
+    <string name="device_approval_blocked_title">Urządzenie zablokowane</string>
+    <string name="device_approval_blocked_message">Administrator zablokował dostęp z tego urządzenia.</string>
+    <string name="device_approval_revoked_title">Dostęp urządzenia cofnięty</string>
+    <string name="device_approval_revoked_message">Dostęp tego urządzenia został cofnięty. Skontaktuj się z administratorem.</string>
+    <string name="device_approval_conflict_title">Konflikt rejestracji urządzenia</string>
+    <string name="device_approval_conflict_message">Nie udało się dopasować tej instalacji do rejestracji w panelu. Skontaktuj się z administratorem.</string>
+    <string name="device_approval_expired_title">Wymagane sprawdzenie zatwierdzenia</string>
+    <string name="device_approval_expired_message">To urządzenie było offline przez ponad siedem dni. Połącz się z internetem i spróbuj ponownie.</string>
+    <string name="device_approval_unverified_title">Nie można zweryfikować urządzenia</string>
+    <string name="device_approval_unverified_message">Połącz się z internetem i spróbuj ponownie. To urządzenie nie ma ważnego zatwierdzenia offline.</string>
+    <string name="device_approval_retry">Ponów próbę</string>
+    <string name="device_approval_exit">Wyjdź</string>
+</resources>

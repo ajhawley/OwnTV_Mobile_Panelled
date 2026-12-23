@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Cihaz onayı kontrol ediliyor</string>
+    <string name="device_approval_checking_message">Bu cihaz doğrulanırken lütfen bekleyin.</string>
+    <string name="device_approval_pending_title">Cihaz onay bekliyor</string>
+    <string name="device_approval_pending_message">Bu cihaz kaydedildi ve bir yöneticinin onayını bekliyor.</string>
+    <string name="device_approval_blocked_title">Cihaz engellendi</string>
+    <string name="device_approval_blocked_message">Bir yönetici bu cihazdan erişimi engelledi.</string>
+    <string name="device_approval_revoked_title">Cihaz erişimi iptal edildi</string>
+    <string name="device_approval_revoked_message">Bu cihazın erişimi iptal edildi. Yöneticiyle iletişime geçin.</string>
+    <string name="device_approval_conflict_title">Cihaz kaydı çakışması</string>
+    <string name="device_approval_conflict_message">Bu yükleme paneldeki kaydıyla eşleştirilemedi. Yöneticiyle iletişime geçin.</string>
+    <string name="device_approval_expired_title">Onay kontrolü gerekli</string>
+    <string name="device_approval_expired_message">Bu cihaz yedi günden uzun süredir çevrimdışı. İnternete bağlanıp tekrar deneyin.</string>
+    <string name="device_approval_unverified_title">Bu cihaz doğrulanamıyor</string>
+    <string name="device_approval_unverified_message">İnternete bağlanıp tekrar deneyin. Bu cihazın geçerli bir çevrimdışı onayı yok.</string>
+    <string name="device_approval_retry">Yeniden dene</string>
+    <string name="device_approval_exit">Çıkış</string>
+</resources>

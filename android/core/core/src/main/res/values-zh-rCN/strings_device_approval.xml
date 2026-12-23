@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">正在检查设备审批状态</string>
+    <string name="device_approval_checking_message">请稍候，正在验证此设备。</string>
+    <string name="device_approval_pending_title">设备等待审批</string>
+    <string name="device_approval_pending_message">此设备已注册，正在等待管理员批准。</string>
+    <string name="device_approval_blocked_title">设备已被封锁</string>
+    <string name="device_approval_blocked_message">管理员已封锁此设备的访问权限。</string>
+    <string name="device_approval_revoked_title">设备访问权限已撤销</string>
+    <string name="device_approval_revoked_message">此设备的访问权限已被撤销。请联系管理员。</string>
+    <string name="device_approval_conflict_title">设备注册冲突</string>
+    <string name="device_approval_conflict_message">无法将此安装与控制面板中的注册记录匹配。请联系管理员。</string>
+    <string name="device_approval_expired_title">需要重新检查审批状态</string>
+    <string name="device_approval_expired_message">此设备已离线超过七天。请连接互联网后重试。</string>
+    <string name="device_approval_unverified_title">无法验证此设备</string>
+    <string name="device_approval_unverified_message">请连接互联网后重试。此设备没有有效的离线审批。</string>
+    <string name="device_approval_retry">重试</string>
+    <string name="device_approval_exit">退出</string>
+</resources>

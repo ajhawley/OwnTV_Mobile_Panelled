@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Verifica dell’approvazione del dispositivo</string>
+    <string name="device_approval_checking_message">Attendi mentre questo dispositivo viene verificato.</string>
+    <string name="device_approval_pending_title">Dispositivo in attesa di approvazione</string>
+    <string name="device_approval_pending_message">Questo dispositivo è registrato e attende l’approvazione di un amministratore.</string>
+    <string name="device_approval_blocked_title">Dispositivo bloccato</string>
+    <string name="device_approval_blocked_message">Un amministratore ha bloccato l’accesso da questo dispositivo.</string>
+    <string name="device_approval_revoked_title">Accesso al dispositivo revocato</string>
+    <string name="device_approval_revoked_message">L’accesso per questo dispositivo è stato revocato. Contatta l’amministratore.</string>
+    <string name="device_approval_conflict_title">Conflitto nella registrazione del dispositivo</string>
+    <string name="device_approval_conflict_message">Non è stato possibile associare questa installazione alla registrazione nel pannello. Contatta l’amministratore.</string>
+    <string name="device_approval_expired_title">Verifica dell’approvazione richiesta</string>
+    <string name="device_approval_expired_message">Questo dispositivo è rimasto offline per più di sette giorni. Connettiti a Internet e riprova.</string>
+    <string name="device_approval_unverified_title">Impossibile verificare questo dispositivo</string>
+    <string name="device_approval_unverified_message">Connettiti a Internet e riprova. Questo dispositivo non dispone di un’approvazione offline valida.</string>
+    <string name="device_approval_retry">Riprova</string>
+    <string name="device_approval_exit">Esci</string>
+</resources>

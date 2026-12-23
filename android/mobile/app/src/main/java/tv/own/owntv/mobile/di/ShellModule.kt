@@ -15,6 +15,7 @@ import tv.own.owntv.mobile.ui.profiles.ProfileGateSession
 import tv.own.owntv.mobile.ui.profiles.ProfilesViewModel
 import tv.own.owntv.mobile.ui.screens.ContentActions
 import tv.own.owntv.mobile.ui.screens.settings.BackupViewModel
+import tv.own.owntv.mobile.ui.setup.DeviceApprovalController
 import tv.own.owntv.mobile.ui.setup.PanelServerRepository
 import tv.own.owntv.mobile.ui.setup.SetupViewModel
 import tv.own.owntv.mobile.ui.shell.ShellViewModel
@@ -51,5 +52,6 @@ val shellModule = module {
     // that promise — so it runs here rather than in a ViewModel that dies with its navigation entry.
     single<CoroutineScope> { CoroutineScope(SupervisorJob() + Dispatchers.Default) }
     single { PanelServerRepository(androidContext()) }
+    single { DeviceApprovalController(get()) }
     viewModel { SetupViewModel(get(), get(), get(), get(), androidContext(), get(), get(), get(), get()) }
 }

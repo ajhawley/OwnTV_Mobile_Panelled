@@ -66,10 +66,16 @@ class PanelServerRepository(context: Context) {
                     token = saved.token,
                     body = payload,
                 )
-                PanelDeviceRegistration(
+                val registration = PanelDeviceRegistration(
                     deviceId = response.optString("device_id", saved.deviceId),
                     status = response.optString("status").toDeviceStatus(),
                 )
+                if (registration.status == PanelDeviceStatus.ACTIVE) {
+                    credentials.recordActiveApproval(System.currentTimeMillis())
+                } else {
+                    credentials.clearActiveApproval()
+                }
+                registration
             } catch (error: PanelApiException) {
                 val status = when (error.errorCode) {
                     "device_blocked" -> PanelDeviceStatus.BLOCKED
@@ -77,9 +83,15 @@ class PanelServerRepository(context: Context) {
                     "device_registration_conflict" -> PanelDeviceStatus.CONFLICT
                     else -> throw error
                 }
+                credentials.clearActiveApproval()
                 PanelDeviceRegistration(saved.deviceId, status)
             }
         }
+    }
+
+    /** Last successful active approval, held in the encrypted installation record. */
+    suspend fun lastActiveApprovalAtMillis(): Long = withContext(Dispatchers.IO) {
+        credentials.getOrCreate().lastActiveApprovalAtMillis
     }
 
     suspend fun loadServers(): List<PanelServer> = withContext(Dispatchers.IO) {

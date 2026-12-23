@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Eszköz jóváhagyásának ellenőrzése</string>
+    <string name="device_approval_checking_message">Kérjük, várjon, amíg ellenőrizzük ezt az eszközt.</string>
+    <string name="device_approval_pending_title">Az eszköz jóváhagyásra vár</string>
+    <string name="device_approval_pending_message">Ez az eszköz regisztrálva van, és egy rendszergazda jóváhagyására vár.</string>
+    <string name="device_approval_blocked_title">Eszköz letiltva</string>
+    <string name="device_approval_blocked_message">Egy rendszergazda letiltotta az eszközről történő hozzáférést.</string>
+    <string name="device_approval_revoked_title">Eszközhozzáférés visszavonva</string>
+    <string name="device_approval_revoked_message">Az eszköz hozzáférését visszavonták. Lépjen kapcsolatba a rendszergazdával.</string>
+    <string name="device_approval_conflict_title">Eszközregisztrációs ütközés</string>
+    <string name="device_approval_conflict_message">Ez a telepítés nem volt összerendelhető a panelen található regisztrációval. Lépjen kapcsolatba a rendszergazdával.</string>
+    <string name="device_approval_expired_title">Jóváhagyás ellenőrzése szükséges</string>
+    <string name="device_approval_expired_message">Ez az eszköz több mint hét napja offline állapotban van. Csatlakozzon az internethez, majd próbálja újra.</string>
+    <string name="device_approval_unverified_title">Az eszköz nem ellenőrizhető</string>
+    <string name="device_approval_unverified_message">Csatlakozzon az internethez, majd próbálja újra. Az eszköz nem rendelkezik érvényes offline jóváhagyással.</string>
+    <string name="device_approval_retry">Újra</string>
+    <string name="device_approval_exit">Kilépés</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Gailuaren onespena egiaztatzen</string>
+    <string name="device_approval_checking_message">Itxaron gailu hau egiaztatu arte.</string>
+    <string name="device_approval_pending_title">Gailua onespenaren zain</string>
+    <string name="device_approval_pending_message">Gailu hau erregistratuta dago eta administratzaile baten onespenaren zain dago.</string>
+    <string name="device_approval_blocked_title">Gailua blokeatuta</string>
+    <string name="device_approval_blocked_message">Administratzaile batek gailu honetako sarbidea blokeatu du.</string>
+    <string name="device_approval_revoked_title">Gailuaren sarbidea baliogabetuta</string>
+    <string name="device_approval_revoked_message">Gailu honen sarbidea baliogabetu da. Jarri administratzailearekin harremanetan.</string>
+    <string name="device_approval_conflict_title">Gailuaren erregistro-gatazka</string>
+    <string name="device_approval_conflict_message">Ezin izan da instalazio hau paneleko erregistroarekin lotu. Jarri administratzailearekin harremanetan.</string>
+    <string name="device_approval_expired_title">Onespena egiaztatu behar da</string>
+    <string name="device_approval_expired_message">Gailu hau zazpi egun baino gehiagoz egon da lineaz kanpo. Konektatu internetera eta saiatu berriro.</string>
+    <string name="device_approval_unverified_title">Ezin izan da gailua egiaztatu</string>
+    <string name="device_approval_unverified_message">Konektatu internetera eta saiatu berriro. Gailu honek ez du lineaz kanpoko onespen baliozkorik.</string>
+    <string name="device_approval_retry">Saiatu berriro</string>
+    <string name="device_approval_exit">Irten</string>
+</resources>

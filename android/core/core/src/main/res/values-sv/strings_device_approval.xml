@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Kontrollerar enhetens godkännande</string>
+    <string name="device_approval_checking_message">Vänta medan den här enheten verifieras.</string>
+    <string name="device_approval_pending_title">Enheten väntar på godkännande</string>
+    <string name="device_approval_pending_message">Den här enheten är registrerad och väntar på att en administratör ska godkänna den.</string>
+    <string name="device_approval_blocked_title">Enheten är blockerad</string>
+    <string name="device_approval_blocked_message">En administratör har blockerat åtkomst från den här enheten.</string>
+    <string name="device_approval_revoked_title">Enhetens åtkomst har återkallats</string>
+    <string name="device_approval_revoked_message">Åtkomsten för den här enheten har återkallats. Kontakta administratören.</string>
+    <string name="device_approval_conflict_title">Konflikt vid enhetsregistrering</string>
+    <string name="device_approval_conflict_message">Den här installationen kunde inte kopplas till registreringen i panelen. Kontakta administratören.</string>
+    <string name="device_approval_expired_title">Godkännandekontroll krävs</string>
+    <string name="device_approval_expired_message">Den här enheten har varit offline i mer än sju dagar. Anslut till internet och försök igen.</string>
+    <string name="device_approval_unverified_title">Det går inte att verifiera enheten</string>
+    <string name="device_approval_unverified_message">Anslut till internet och försök igen. Den här enheten saknar ett giltigt offlinegodkännande.</string>
+    <string name="device_approval_retry">Försök igen</string>
+    <string name="device_approval_exit">Avsluta</string>
+</resources>

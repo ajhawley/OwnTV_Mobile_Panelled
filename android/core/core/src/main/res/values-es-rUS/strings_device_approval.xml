@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Comprobando la aprobación del dispositivo</string>
+    <string name="device_approval_checking_message">Espera mientras se verifica este dispositivo.</string>
+    <string name="device_approval_pending_title">Dispositivo pendiente de aprobación</string>
+    <string name="device_approval_pending_message">Este dispositivo está registrado y espera la aprobación de un administrador.</string>
+    <string name="device_approval_blocked_title">Dispositivo bloqueado</string>
+    <string name="device_approval_blocked_message">Un administrador bloqueó el acceso desde este dispositivo.</string>
+    <string name="device_approval_revoked_title">Acceso al dispositivo revocado</string>
+    <string name="device_approval_revoked_message">Se revocó el acceso de este dispositivo. Comunícate con el administrador.</string>
+    <string name="device_approval_conflict_title">Conflicto en el registro del dispositivo</string>
+    <string name="device_approval_conflict_message">No se pudo asociar esta instalación con su registro en el panel. Comunícate con el administrador.</string>
+    <string name="device_approval_expired_title">Se requiere verificar la aprobación</string>
+    <string name="device_approval_expired_message">Este dispositivo ha estado desconectado por más de siete días. Conéctate a internet e inténtalo de nuevo.</string>
+    <string name="device_approval_unverified_title">No se puede verificar este dispositivo</string>
+    <string name="device_approval_unverified_message">Conéctate a internet y vuelve a intentarlo. Este dispositivo no tiene una aprobación sin conexión válida.</string>
+    <string name="device_approval_retry">Reintentar</string>
+    <string name="device_approval_exit">Salir</string>
+</resources>

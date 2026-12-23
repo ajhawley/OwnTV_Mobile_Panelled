@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Kontrollerer enhedens godkendelse</string>
+    <string name="device_approval_checking_message">Vent, mens denne enhed bliver bekræftet.</string>
+    <string name="device_approval_pending_title">Enheden afventer godkendelse</string>
+    <string name="device_approval_pending_message">Denne enhed er registreret og afventer en administrators godkendelse.</string>
+    <string name="device_approval_blocked_title">Enheden er blokeret</string>
+    <string name="device_approval_blocked_message">En administrator har blokeret adgangen fra denne enhed.</string>
+    <string name="device_approval_revoked_title">Enhedens adgang er tilbagekaldt</string>
+    <string name="device_approval_revoked_message">Adgangen for denne enhed er tilbagekaldt. Kontakt administratoren.</string>
+    <string name="device_approval_conflict_title">Konflikt ved enhedsregistrering</string>
+    <string name="device_approval_conflict_message">Denne installation kunne ikke matches med registreringen i panelet. Kontakt administratoren.</string>
+    <string name="device_approval_expired_title">Godkendelseskontrol påkrævet</string>
+    <string name="device_approval_expired_message">Denne enhed har været offline i mere end syv dage. Opret forbindelse til internettet, og prøv igen.</string>
+    <string name="device_approval_unverified_title">Enheden kunne ikke bekræftes</string>
+    <string name="device_approval_unverified_message">Opret forbindelse til internettet, og prøv igen. Denne enhed har ingen gyldig offlinegodkendelse.</string>
+    <string name="device_approval_retry">Prøv igen</string>
+    <string name="device_approval_exit">Afslut</string>
+</resources>

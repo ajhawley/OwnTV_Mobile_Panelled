@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">جارٍ التحقق من اعتماد الجهاز</string>
+    <string name="device_approval_checking_message">يرجى الانتظار حتى يتم التحقق من هذا الجهاز.</string>
+    <string name="device_approval_pending_title">الجهاز بانتظار الموافقة</string>
+    <string name="device_approval_pending_message">تم تسجيل هذا الجهاز وهو بانتظار موافقة المسؤول.</string>
+    <string name="device_approval_blocked_title">الجهاز محظور</string>
+    <string name="device_approval_blocked_message">قام المسؤول بحظر الوصول من هذا الجهاز.</string>
+    <string name="device_approval_revoked_title">تم إلغاء صلاحية الوصول إلى الجهاز</string>
+    <string name="device_approval_revoked_message">تم إلغاء صلاحية الوصول لهذا الجهاز. يرجى التواصل مع المسؤول.</string>
+    <string name="device_approval_conflict_title">تعارض في تسجيل الجهاز</string>
+    <string name="device_approval_conflict_message">تعذرت مطابقة هذا التثبيت مع تسجيله في لوحة التحكم. يرجى التواصل مع المسؤول.</string>
+    <string name="device_approval_expired_title">يلزم التحقق من الموافقة</string>
+    <string name="device_approval_expired_message">ظل هذا الجهاز غير متصل بالإنترنت لأكثر من سبعة أيام. اتصل بالإنترنت وحاول مرة أخرى.</string>
+    <string name="device_approval_unverified_title">تعذر التحقق من الجهاز</string>
+    <string name="device_approval_unverified_message">اتصل بالإنترنت وحاول مرة أخرى. لا يملك هذا الجهاز موافقة صالحة للاستخدام دون اتصال.</string>
+    <string name="device_approval_retry">إعادة المحاولة</string>
+    <string name="device_approval_exit">خروج</string>
+</resources>

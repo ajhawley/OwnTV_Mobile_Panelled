@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">Vérification de l’approbation de l’appareil</string>
+    <string name="device_approval_checking_message">Veuillez patienter pendant la vérification de cet appareil.</string>
+    <string name="device_approval_pending_title">Appareil en attente d’approbation</string>
+    <string name="device_approval_pending_message">Cet appareil est enregistré et attend l’approbation d’un administrateur.</string>
+    <string name="device_approval_blocked_title">Appareil bloqué</string>
+    <string name="device_approval_blocked_message">Un administrateur a bloqué l’accès depuis cet appareil.</string>
+    <string name="device_approval_revoked_title">Accès à l’appareil révoqué</string>
+    <string name="device_approval_revoked_message">L’accès de cet appareil a été révoqué. Contactez l’administrateur.</string>
+    <string name="device_approval_conflict_title">Conflit lors de l’enregistrement de l’appareil</string>
+    <string name="device_approval_conflict_message">Cette installation n’a pas pu être associée à son enregistrement dans le panneau. Contactez l’administrateur.</string>
+    <string name="device_approval_expired_title">Vérification de l’approbation requise</string>
+    <string name="device_approval_expired_message">Cet appareil est hors ligne depuis plus de sept jours. Connectez-vous à Internet et réessayez.</string>
+    <string name="device_approval_unverified_title">Impossible de vérifier cet appareil</string>
+    <string name="device_approval_unverified_message">Connectez-vous à Internet et réessayez. Cet appareil ne dispose d’aucune approbation hors ligne valide.</string>
+    <string name="device_approval_retry">Réessayer</string>
+    <string name="device_approval_exit">Quitter</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="device_approval_checking_title">ഉപകരണത്തിന്റെ അംഗീകാരം പരിശോധിക്കുന്നു</string>
+    <string name="device_approval_checking_message">ഈ ഉപകരണം പരിശോധിക്കുന്നതുവരെ ദയവായി കാത്തിരിക്കുക.</string>
+    <string name="device_approval_pending_title">ഉപകരണം അംഗീകാരത്തിനായി കാത്തിരിക്കുന്നു</string>
+    <string name="device_approval_pending_message">ഈ ഉപകരണം രജിസ്റ്റർ ചെയ്തിട്ടുണ്ട്; അഡ്മിനിസ്ട്രേറ്ററുടെ അംഗീകാരത്തിനായി കാത്തിരിക്കുകയാണ്.</string>
+    <string name="device_approval_blocked_title">ഉപകരണം തടഞ്ഞിരിക്കുന്നു</string>
+    <string name="device_approval_blocked_message">ഒരു അഡ്മിനിസ്ട്രേറ്റർ ഈ ഉപകരണത്തിൽ നിന്നുള്ള പ്രവേശനം തടഞ്ഞു.</string>
+    <string name="device_approval_revoked_title">ഉപകരണത്തിന്റെ പ്രവേശനാനുമതി റദ്ദാക്കി</string>
+    <string name="device_approval_revoked_message">ഈ ഉപകരണത്തിന്റെ പ്രവേശനാനുമതി റദ്ദാക്കിയിരിക്കുന്നു. അഡ്മിനിസ്ട്രേറ്ററെ ബന്ധപ്പെടുക.</string>
+    <string name="device_approval_conflict_title">ഉപകരണ രജിസ്ട്രേഷൻ പൊരുത്തക്കേട്</string>
+    <string name="device_approval_conflict_message">ഈ ഇൻസ്റ്റാളേഷനെ പാനലിലെ രജിസ്ട്രേഷനുമായി പൊരുത്തപ്പെടുത്താനായില്ല. അഡ്മിനിസ്ട്രേറ്ററെ ബന്ധപ്പെടുക.</string>
+    <string name="device_approval_expired_title">അംഗീകാരം പരിശോധിക്കണം</string>
+    <string name="device_approval_expired_message">ഈ ഉപകരണം ഏഴ് ദിവസത്തിലധികമായി ഓഫ്‌ലൈനിലാണ്. ഇന്റർനെറ്റിലേക്ക് കണക്റ്റ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="device_approval_unverified_title">ഈ ഉപകരണം പരിശോധിക്കാനായില്ല</string>
+    <string name="device_approval_unverified_message">ഇന്റർനെറ്റിലേക്ക് കണക്റ്റ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക. ഈ ഉപകരണത്തിന് സാധുവായ ഓഫ്‌ലൈൻ അംഗീകാരമില്ല.</string>
+    <string name="device_approval_retry">വീണ്ടും ശ്രമിക്കുക</string>
+    <string name="device_approval_exit">പുറത്തുകടക്കുക</string>
+</resources>

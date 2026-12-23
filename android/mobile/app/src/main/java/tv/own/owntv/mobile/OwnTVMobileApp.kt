@@ -171,9 +171,10 @@ class OwnTVMobileApp : Application(), androidx.work.Configuration.Provider {
         appScope.launch {
             runCatching {
                 val koin = GlobalContext.get()
-                val panel = koin.get<tv.own.owntv.mobile.ui.setup.PanelServerRepository>()
-                val registration = panel.registerDevice()
-                if (registration.status == tv.own.owntv.mobile.ui.setup.PanelDeviceStatus.ACTIVE) {
+                val approval = koin.get<tv.own.owntv.mobile.ui.setup.DeviceApprovalController>()
+                approval.refresh()
+                if (approval.state.value == tv.own.owntv.mobile.ui.setup.DeviceApprovalState.Active) {
+                    val panel = koin.get<tv.own.owntv.mobile.ui.setup.PanelServerRepository>()
                     val servers = panel.loadServers()
                     val sources = koin.get<tv.own.owntv.core.database.dao.SourceDao>().getAllOnce()
                     val providerIds = sources.asSequence()
