@@ -72,12 +72,8 @@ class SetupViewModel(
             )
 
             try {
-                val registration = panelServerRepository.registerDevice()
-                if (registration.status != PanelDeviceStatus.ACTIVE) {
-                    _panelServerState.value = PanelServerUiState(deviceStatus = registration.status)
-                    return@launch
-                }
-
+                // Device approval is enforced by the app-wide gate. Do not register again here:
+                // this screen only needs to load the panel's server list.
                 val servers = panelServerRepository.loadServers()
                 try {
                     syncPanelProviderAssociations(servers)

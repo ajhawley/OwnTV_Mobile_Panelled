@@ -265,7 +265,6 @@ fun SetupFlow(
                     panelServersError = panelServerState.error,
                     panelDeviceStatus = panelServerState.deviceStatus,
                     onRefreshPanelServers = vm::refreshPanelServers,
-                    onCheckPanelApproval = vm::refreshPanelServers,
                     accountCheckMessage = accountCheckMessage,
                     isCheckingAccount = isCheckingAccount,
                     onStartXtream = { name, server, user, pass, ua, referer, refresh, live, movies, series, hls ->
