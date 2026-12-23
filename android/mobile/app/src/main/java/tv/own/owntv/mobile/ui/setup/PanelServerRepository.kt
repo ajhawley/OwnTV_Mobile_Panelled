@@ -89,6 +89,10 @@ class PanelServerRepository(context: Context) {
         }
     }
 
+    /** Read the saved approval synchronously before the app's first UI state is created. */
+    fun cachedLastActiveApprovalAtMillis(): Long =
+        credentials.getOrCreate().lastActiveApprovalAtMillis
+
     /** Last successful active approval, held in the encrypted installation record. */
     suspend fun lastActiveApprovalAtMillis(): Long = withContext(Dispatchers.IO) {
         credentials.getOrCreate().lastActiveApprovalAtMillis
